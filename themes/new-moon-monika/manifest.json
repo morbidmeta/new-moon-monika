@@ -1,0 +1,13 @@
+{
+	"id": "morbidmeta.new-moon-monika",
+	"name": "New Moon Monika",
+	"description": "Pitch black darkness with shades of purple beauty.",
+	"authors": [
+		{
+			"name": "morbidmeta",
+			"id": "366436594162597889"
+		}
+	],
+	"version": "1.0.0",
+	"main": "theme.json"
+}
