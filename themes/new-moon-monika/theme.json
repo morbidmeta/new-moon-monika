@@ -523,8 +523,8 @@
 		"YELLOW_NEW_99": "#00051c"
 	},
 	"background": {
-		"url": "https://example.com/wallpaper.png",
-		"blur": 4,
+		"url": "https://raw.githubusercontent.com/morbidmeta/new-moon-monika/refs/heads/main/themes/new-moon-monika/assets/background.png",
+		"blur": 0,
 		"opacity": 0.5
 	}
 }
